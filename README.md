@@ -1,1 +1,1 @@
-# COMP-541-Flight-Prices-Data-Mining
+# COMP-541-Weather to Disease prediction data
