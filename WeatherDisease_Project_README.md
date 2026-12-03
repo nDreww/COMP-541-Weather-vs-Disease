@@ -1,5 +1,5 @@
 # Weather and Disease Prediction — COMP-541
-
+# Project authors: Mahin, Paola, Andrew
 ## Project question
 
 How are temperature, humidity, and wind speed associated with the disease labels in the supplied dataset, and how well can weather alone predict those labels?
