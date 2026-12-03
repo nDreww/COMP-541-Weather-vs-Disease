@@ -6,7 +6,7 @@ How are temperature, humidity, and wind speed associated with the disease labels
 
 ## Project files
 
-- `WeatherDiseasePrediction_Completed.ipynb` — complete, executed analysis notebook with explanatory `# Mahin:` comments throughout the code.
+- `WeatherDiseasePrediction_mahin.ipynb` — complete, executed analysis notebook with explanatory `# Mahin:` comments throughout the code.
 - `WeatherDisease.csv` — supplied dataset used by the notebook.
 
 Keep the notebook and CSV in the same folder. Run the notebook from top to bottom in Jupyter or another compatible notebook environment.
